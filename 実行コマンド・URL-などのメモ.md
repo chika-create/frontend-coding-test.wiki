@@ -4,7 +4,7 @@
 - ビルド
   - `npx remix vite:build`
 - アプリの実行
-  - npx `remix-serve build/server/index.js`
+  - `npx remix-serve build/server/index.js`
 - ローカル URL
   - `http://localhost:3000`
 - Vercel URL
