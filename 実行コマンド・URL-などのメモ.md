@@ -7,3 +7,5 @@
   - npx `remix-serve build/server/index.js`
 - ローカル URL
   - `http://localhost:3000`
+- Vercel URL
+  - `https://frontend-coding-test-cyan.vercel.app/`
