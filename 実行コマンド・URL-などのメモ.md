@@ -14,3 +14,12 @@
 
 - ライブラリとかインストール
   - `npm install`
+  - `npm install remix`（不要なはずだけど、remix パッケージが存在しない場合はインストール）
+
+## 上手くいかない時
+- モジュールのキャッシュをクリア
+  - `npx vite --force`
+- 依存関係を再インストールする
+  - `rm -rf node_modules`
+  - `rm package-lock.json`
+  - `npm install`
