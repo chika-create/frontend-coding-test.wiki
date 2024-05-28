@@ -9,3 +9,8 @@
   - `http://localhost:3000`
 - Vercel URL
   - `https://frontend-coding-test-cyan.vercel.app/`
+
+# 初期設定
+
+- ライブラリとかインストール
+  - `npm install`
