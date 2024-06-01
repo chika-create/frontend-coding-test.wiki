@@ -23,3 +23,8 @@
   - `rm -rf node_modules`
   - `rm package-lock.json`
   - `npm install`
+
+## パッケージのインストール
+
+- Recharts
+  - `npm install recharts`
